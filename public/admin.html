@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel &amp; Kassa — NextCode IT Academy</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/admin.css" />
+</head>
+<body>
+  <!-- LOGIN VIEW -->
+  <div id="loginView" class="login-shell">
+    <div class="login-card">
+      <div class="login-header">
+        <span class="brand-mark">NC</span>
+        <div>
+          <h1>Admin Panelga kirish</h1>
+          <p>NextCode IT Academy • Login saqlash &amp; Payment</p>
+        </div>
+      </div>
+
+      <form id="loginForm" style="display:grid; gap:14px;">
+        <div class="field">
+          <label for="loginUsername">Login yoki telefon raqam</label>
+          <input class="input" id="loginUsername" required autocomplete="username" placeholder="Masalan: superadmin" />
+        </div>
+        <div class="field">
+          <label for="loginPassword">Parol</label>
+          <input class="input" id="loginPassword" type="password" required autocomplete="current-password" placeholder="••••••••" />
+        </div>
+        <label style="display:flex; align-items:center; gap:8px; font-size:0.86rem; color:#334155; cursor:pointer;">
+          <input type="checkbox" id="loginRemember" checked />
+          Eslab qolish (30 kunlik HttpOnly session cookie)
+        </label>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Kirish</button>
+        <div id="loginError"></div>
+      </form>
+
+      <div class="demo-box">
+        <div class="demo-box-title">Sinov akkauntlari (bosing — avtomatik to‘ldiradi)</div>
+        <div class="demo-chips">
+          <button type="button" class="demo-chip" data-u="superadmin" data-p="Super123!">SuperAdmin</button>
+          <button type="button" class="demo-chip" data-u="admin" data-p="Admin123!">Admin</button>
+          <button type="button" class="demo-chip" data-u="menejer" data-p="Menejer123!">Menejer (Chilonzor)</button>
+          <button type="button" class="demo-chip" data-u="registrator" data-p="Reg123!">Registrator</button>
+          <button type="button" class="demo-chip" data-u="kassir" data-p="Kassir123!">Kassir</button>
+        </div>
+        <div style="margin-top:14px; font-size:0.82rem; text-align:center;">
+          <a href="/" class="meta-line" style="color:var(--primary); font-weight:600; justify-content:center;"><span data-icon="arrow-left" data-size="14"></span> Asosiy saytga qaytish</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AUTHENTICATED ADMIN SHELL -->
+  <div id="appShell" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <a href="/" class="brand">
+        <span class="brand-mark">NC</span>
+        <span>NextCode Panel</span>
+      </a>
+
+      <div class="user-pill" id="sidebarUserPill"></div>
+
+      <nav class="nav-menu" id="navMenu"></nav>
+
+      <div class="sidebar-foot">
+        <a href="/" class="btn btn-outline-light btn-sm" style="width:100%;"><span data-icon="globe" data-size="15"></span> Saytni ko‘rish</a>
+        <button type="button" id="logoutBtn" class="btn btn-danger btn-sm" style="width:100%;"><span data-icon="log-out" data-size="15"></span> Chiqish (Logout)</button>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <button type="button" id="mobileMenuBtn" class="btn btn-outline btn-sm mobile-menu-btn"><span data-icon="menu" data-size="16"></span></button>
+          <div>
+            <h2 id="pageTitle">Boshqaruv paneli</h2>
+            <p id="pageSubtitle">Xush kelibsiz</p>
+          </div>
+        </div>
+        <div id="topbarActions"></div>
+      </header>
+
+      <main class="content" id="mainContent"></main>
+    </div>
+  </div>
+
+  <!-- MODAL -->
+  <div id="modalBackdrop" class="modal-backdrop hidden">
+    <div class="modal-box" id="modalBox">
+      <div class="modal-head">
+        <h3 id="modalTitle">Modal</h3>
+        <button type="button" class="btn btn-outline btn-sm" id="modalCloseBtn"><span data-icon="x" data-size="14"></span> Yopish</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="toastRoot"></div>
+
+  <script src="/icons.js"></script>
+  <script src="/admin.js"></script>
+</body>
+</html>

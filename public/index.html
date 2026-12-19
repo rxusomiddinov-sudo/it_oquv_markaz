@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextCode IT Academy — Zamonaviy Dasturlash va To'lov Tizimi</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark">NC</span>
+        <span>NextCode IT Academy</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#bolimlar">Afzalliklar</a>
+        <a href="#kurslar">Kurslar &amp; Narxlar</a>
+        <a href="#guruhlar">Ochiq Guruhlar</a>
+        <a href="#jamoa">O‘qituvchilar</a>
+        <a href="#intervyu">Intervyular</a>
+        <a href="#royxat">Ro‘yxatdan o‘tish</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#kurslar" class="btn btn-outline-light btn-sm">Kurslar</a>
+        <a href="#royxat" class="btn btn-primary btn-sm">Kursga yozilish</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow"><span data-icon="zap" data-size="14"></span> Zamonaviy IT O‘quv Markazi • Toshkent</div>
+        <h1>Zamonaviy kasblarni real loyihalar bilan o‘rganing</h1>
+        <p>
+          Tajribali Senior mentorlar, har kuni Support Teacher yordami, real portfel loyihalar va
+          ishga joylashishgacha bo‘lgan to‘liq qo‘llab-quvvatlash bilan IT karyerangizni boshlang.
+        </p>
+        <div class="hero-cta">
+          <a href="#royxat" class="btn btn-primary">Hoziroq ro‘yxatdan o‘tish</a>
+          <a href="#kurslar" class="btn btn-outline-light">Kurslarni ko‘rish <span data-icon="arrow-right" data-size="16"></span></a>
+        </div>
+        <div class="hero-stats" id="heroStats">
+          <div class="stat-pill"><strong>—</strong><span>O‘quvchilar</span></div>
+          <div class="stat-pill"><strong>—</strong><span>Faol guruhlar</span></div>
+          <div class="stat-pill"><strong>—</strong><span>Mentor &amp; Support</span></div>
+          <div class="stat-pill"><strong>—</strong><span>Filiallar</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="/assets/real-branch.jpg" alt="NextCode IT Academy" class="hero-visual" />
+        <h3 class="meta-line"><span data-icon="check-circle" data-size="18"></span> O‘quv jarayonidagi afzalliklar</h3>
+        <div class="role-preview-list">
+          <div class="role-preview-item">
+            <span class="meta-line"><span data-icon="book-open" data-size="14"></span> 80% amaliyot va real loyihalar</span>
+            <span class="badge badge-blue">Amaliy</span>
+          </div>
+          <div class="role-preview-item">
+            <span class="meta-line"><span data-icon="users" data-size="14"></span> Har kuni Support Teacher ko‘magi</span>
+            <span class="badge badge-green">Mentor</span>
+          </div>
+          <div class="role-preview-item">
+            <span class="meta-line"><span data-icon="video" data-size="14"></span> Bitiruvchilar intervyulari &amp; CV</span>
+            <span class="badge badge-amber">Karyera</span>
+          </div>
+          <div class="role-preview-item">
+            <span class="meta-line"><span data-icon="map-pin" data-size="14"></span> 3 ta zamonaviy filial &amp; coworking</span>
+            <span class="badge badge-slate">Toshkent</span>
+          </div>
+        </div>
+        <div style="margin-top: 16px;">
+          <a href="#royxat" class="btn btn-success" style="width: 100%;">Bepul konsultatsiyaga yozilish</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAYT BO'LIMLARI VA KARTALAR -->
+  <section class="section" id="bolimlar">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">Sayt bo‘limlari &amp; Filiallar</div>
+          <h2>Nega aynan NextCode IT Academy?</h2>
+          <p>Bizning barcha filiallarimiz va asosiy o‘quv yo‘nalishlarimiz bo‘yicha so‘nggi yangiliklar.</p>
+        </div>
+        <div class="filter-pills" id="branchFilterPills"></div>
+      </div>
+      <div class="grid-3" id="cardsGrid"></div>
+    </div>
+  </section>
+
+  <!-- KURSLAR VA NARXLAR -->
+  <section class="section section-alt" id="kurslar">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">Kurslar va Narxlar</div>
+          <h2>Yo‘nalishni tanlang</h2>
+          <p>Eng talabgir IT yo‘nalishlar bo‘yicha shaffof oylik to‘lovlar.</p>
+        </div>
+      </div>
+      <div class="grid-4" id="coursesGrid"></div>
+    </div>
+  </section>
+
+  <!-- OCHIQ GURUHLAR -->
+  <section class="section" id="guruhlar">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">Guruhlar</div>
+          <h2>Faol va yangi ochilayotgan guruhlar</h2>
+          <p>Har bir guruh o‘qituvchi, support teacher, xona va dars jadvali bilan biriktirilgan.</p>
+        </div>
+      </div>
+      <div class="grid-3" id="groupsGrid"></div>
+    </div>
+  </section>
+
+  <!-- O'QITUVCHILAR VA SUPPORT TEACHERLAR -->
+  <section class="section section-alt" id="jamoa">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">Mentorlar jamoasi</div>
+          <h2>Teacher &amp; Support Teacherlar</h2>
+          <p>Tajribali dasturchilar va amaliyotda doimo yoningizda bo‘ladigan yordamchilar.</p>
+        </div>
+      </div>
+      <h3 style="margin-bottom: 14px; font-size: 1.15rem;">Asosiy O‘qituvchilar (Teachers)</h3>
+      <div class="grid-3" id="teachersGrid" style="margin-bottom: 34px;"></div>
+
+      <h3 style="margin-bottom: 14px; font-size: 1.15rem;">Support Teacherlar</h3>
+      <div class="grid-3" id="supportTeachersGrid"></div>
+    </div>
+  </section>
+
+  <!-- INTERVYULAR -->
+  <section class="section" id="intervyu">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-tag">Natijalar</div>
+          <h2>Bitiruvchilar bilan Intervyular</h2>
+          <p>Real ishga joylashgan bitiruvchilarimizning tajribasi va hikoyalari.</p>
+        </div>
+      </div>
+      <div class="grid-2" id="interviewsGrid"></div>
+    </div>
+  </section>
+
+  <!-- O'QUVCHI RO'YXATDAN O'TISH -->
+  <section class="section section-alt" id="royxat">
+    <div class="container">
+      <div class="register-wrap">
+        <div>
+          <div class="hero-eyebrow" style="margin-bottom: 12px;"><span data-icon="file-text" data-size="14"></span> Bepul konsultatsiya</div>
+          <h2 style="font-size: 2rem; line-height: 1.18;">Kursga yoziling</h2>
+          <p>
+            Ism, familya, yosh va telefon raqamingizni qoldiring. Mutaxassislarimiz tez orada siz bilan
+            bog‘lanib, mos guruh va bepul sinov darsini tanlashda yordam beradi.
+          </p>
+          <div id="branchesContactList" style="margin-top: 22px; display: grid; gap: 10px;"></div>
+        </div>
+
+        <form class="form-card" id="publicRegisterForm">
+          <h3 style="margin-bottom: 16px;">Ma‘lumotlaringizni kiriting</h3>
+          <div class="form-grid">
+            <div class="field">
+              <label for="regFirstName">Ismingiz *</label>
+              <input class="input" id="regFirstName" required placeholder="Masalan: Jasurbek" />
+            </div>
+            <div class="field">
+              <label for="regLastName">Familyangiz *</label>
+              <input class="input" id="regLastName" required placeholder="Masalan: Karimov" />
+            </div>
+            <div class="field">
+              <label for="regAge">Yoshingiz *</label>
+              <input class="input" id="regAge" type="number" min="6" max="100" required placeholder="20" />
+            </div>
+            <div class="field">
+              <label for="regPhone">Telefon raqamingiz *</label>
+              <input class="input" id="regPhone" required placeholder="+998 90 123 45 67" />
+            </div>
+            <div class="field">
+              <label for="regBranch">Filial</label>
+              <select class="select" id="regBranch"></select>
+            </div>
+            <div class="field">
+              <label for="regCourse">Kurs yo‘nalishi</label>
+              <select class="select" id="regCourse"></select>
+            </div>
+            <div class="field full">
+              <label for="regNotes">Izoh (ixtiyoriy)</label>
+              <input class="input" id="regNotes" placeholder="Qaysi vaqt qulay?" />
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 16px;">
+            Ariza yuborish
+          </button>
+          <div id="regFeedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>NextCode IT Academy</strong> — Zamonaviy dasturlash va IT ta‘lim markazi.</div>
+      <div>© 2026 NextCode IT Academy. Barcha huquqlar himoyalangan.</div>
+    </div>
+  </footer>
+
+  <script src="/icons.js"></script>
+  <script src="/site.js"></script>
+</body>
+</html>
